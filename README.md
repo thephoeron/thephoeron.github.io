@@ -1,5 +1,9 @@
 # Common Lisp Libraries
 
+## Learn Lisp The Hard Way
+
+- Learn Lisp The Hard Way ([Repo](https://github.com/thephoeron/LLTHW)): A book on Common Lisp, still a draft in progress, based on LxTHW, Zed Shaw's old open-source project for writing your own programming language book.
+
 ## EigenLisp
 
 - [EigenLisp](https://github.com/EigenLisp): A new implementation of Common Lisp, designed for scientific computing.
