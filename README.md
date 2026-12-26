@@ -42,7 +42,7 @@
 - CL-ISAAC ([API Docs](https://thephoeron.github.io/cl-isaac/), [Repo](https://github.com/thephoeron/cl-isaac)): An optimized version of Bob Jenkins' ISAAC-32 and ISAAC-64 cryptographic random number generators.
 - CL-STRUCTURAL-DIFF ([API Docs](https://thephoeron.github.io/cl-structural-diff/), [Repo](https://github.com/thephoeron/cl-structural-diff)): A structural diff, patch and three-way merge for Lisp code that compares trees instead of lines.
 - GENERALIZED-REFERENCE ([API Docs](https://thephoeron.github.io/generalized-reference/), [Repo](https://github.com/thephoeron/generalized-reference)): A single interface for reading and setting places in nested data, by any sequence of place identifiers.
-- LET-OVER-LAMBDA ([API Docs](https://thephoeron.github.io/let-over-lambda/), [Repo](https://github.com/thephoeron/let-over-lambda)): A maintained version of the macros from Doug Hoyte's book *Let Over Lambda*, with community updates.
+- LET-OVER-LAMBDA ([API Docs](https://thephoeron.github.io/let-over-lambda/), [Repo](https://github.com/thephoeron/let-over-lambda)): A packaged version of the macros from Doug Hoyte's book *Let Over Lambda*, with community updates.
 
 # Sponsorship
 
