@@ -1,4 +1,4 @@
-# Common Lisp Libraries
+# Common Lisp Projects
 
 ## Learn Lisp The Hard Way
 
