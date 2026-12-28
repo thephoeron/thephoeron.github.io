@@ -42,7 +42,7 @@ permalink: /common-lisp-projects/
 - BAPHOMET ([API Docs](https://thephoeron.github.io/baphomet/), [Repo](https://github.com/thephoeron/baphomet)): A library of extensible definition forms that support the packages-as-types convention.
 - BIT-SMASHER ([API Docs](https://thephoeron.github.io/bit-smasher/), [Repo](https://github.com/thephoeron/bit-smasher)): A library for bit-vector arithmetic and conversions between bits, octets, integers and hexadecimal.
 - CL-CUNEIFORM ([Repo](https://github.com/thephoeron/cl-cuneiform)): A library for handling and parsing Unicode cuneiform signs, Sumerian and Akkadian, and their transliterations.
-- CL-DATALOG ([Repo](https://github.com/thephoeron/cl-datalog)): A planned DSL for Datalog, the declarative logic programming language.
+- CL-DATALOG ([API Docs](https://thephoeron.github.io/cl-datalog/), [Repo](https://github.com/thephoeron/cl-datalog)): A DSL for Datalog, the declarative logic programming language.
 - CL-FIGLET ([API Docs](https://thephoeron.github.io/cl-figlet/), [Repo](https://github.com/thephoeron/cl-figlet)): A native rewrite of FIGlet that renders text as ASCII art in FIGlet and TOIlet fonts.
 - CL-ISAAC ([API Docs](https://thephoeron.github.io/cl-isaac/), [Repo](https://github.com/thephoeron/cl-isaac)): An optimized version of Bob Jenkins' ISAAC-32 and ISAAC-64 cryptographic random number generators.
 - CL-STRUCTURAL-DIFF ([API Docs](https://thephoeron.github.io/cl-structural-diff/), [Repo](https://github.com/thephoeron/cl-structural-diff)): A structural diff, patch and three-way merge for Lisp code that compares trees instead of lines.
