@@ -14,6 +14,7 @@ permalink: /common-lisp-projects/
 - OPEN-BLACKFIRE ([API Docs](https://thephoeron.github.io/open-blackfire/), [Repo](https://github.com/thephoeron/open-blackfire)): A vendor-agnostic quantum computing framework, in early development, with exact gates on a register of qubits.
 - CL-PHOTONIC ([API Docs](https://thephoeron.github.io/cl-photonic/), [Repo](https://github.com/thephoeron/cl-photonic)): A photonic quantum computing framework that simulates programmable linear-optical processors.
 - CL-DMRG ([API Docs](https://thephoeron.github.io/cl-dmrg/), [Repo](https://github.com/thephoeron/cl-dmrg)): A planned library of matrix product states for approximating one-dimensional quantum systems.
+- CL-OQS ([API Docs](https://thephoeron.github.io/cl-oqs/), [Repo](https://github.com/thephoeron/cl-oqs)): A library for simulating open quantum systems in continuous time, with master equations, quantum trajectories and exact noise channels.
 - HYPERLATTICES ([API Docs](https://thephoeron.github.io/hyperlattices/), [Repo](https://github.com/thephoeron/hyperlattices)): A library of posets, lattices, hyperlattices, superlattices and their quantum forms as algebraic data types.
 
 ## Protocols
