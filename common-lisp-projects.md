@@ -15,6 +15,7 @@ permalink: /common-lisp-projects/
 - CL-PHOTONIC ([API Docs](https://thephoeron.github.io/cl-photonic/), [Repo](https://github.com/thephoeron/cl-photonic)): A photonic quantum computing framework that simulates programmable linear-optical processors.
 - CL-DMRG ([API Docs](https://thephoeron.github.io/cl-dmrg/), [Repo](https://github.com/thephoeron/cl-dmrg)): A planned library of matrix product states for approximating one-dimensional quantum systems.
 - CL-OQS ([API Docs](https://thephoeron.github.io/cl-oqs/), [Repo](https://github.com/thephoeron/cl-oqs)): A library for simulating open quantum systems in continuous time, with master equations, quantum trajectories and exact noise channels.
+- QGAME ([API Docs](https://thephoeron.github.io/qgame/), [Repo](https://github.com/thephoeron/qgame)): Lee Spector's Quantum Gate and Measurement Emulator, from his book *Automatic Quantum Computer Programming* (2004), maintained here for convenience.
 
 ## Mathematics and Algebraic Data Types
 
