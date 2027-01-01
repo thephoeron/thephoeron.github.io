@@ -15,7 +15,16 @@ permalink: /common-lisp-projects/
 - CL-PHOTONIC ([API Docs](https://thephoeron.github.io/cl-photonic/), [Repo](https://github.com/thephoeron/cl-photonic)): A photonic quantum computing framework that simulates programmable linear-optical processors.
 - CL-DMRG ([API Docs](https://thephoeron.github.io/cl-dmrg/), [Repo](https://github.com/thephoeron/cl-dmrg)): A planned library of matrix product states for approximating one-dimensional quantum systems.
 - CL-OQS ([API Docs](https://thephoeron.github.io/cl-oqs/), [Repo](https://github.com/thephoeron/cl-oqs)): A library for simulating open quantum systems in continuous time, with master equations, quantum trajectories and exact noise channels.
+- QGAME ([API Docs](https://thephoeron.github.io/qgame/), [Repo](https://github.com/thephoeron/qgame)): Lee Spector's Quantum Gate and Measurement Emulator, from his book *Automatic Quantum Computer Programming* (2004), maintained here for convenience.
+
+## Mathematics and Algebraic Data Types
+
 - HYPERLATTICES ([API Docs](https://thephoeron.github.io/hyperlattices/), [Repo](https://github.com/thephoeron/hyperlattices)): A library of posets, lattices, hyperlattices, superlattices and their quantum forms as algebraic data types.
+- CL-POWER-SERIES ([API Docs](https://thephoeron.github.io/cl-power-series/), [Repo](https://github.com/thephoeron/cl-power-series)): An in-progress library of formal power series over any coefficient ring, on a modernized SERIES kernel.
+- CL-MODERN-SERIES ([API Docs](https://thephoeron.github.io/cl-modern-series/), [Repo](https://github.com/thephoeron/cl-modern-series)): An in-progress drop-in replacement for the SERIES library, on the kernel of CL-POWER-SERIES.
+- CL-TIME-SERIES ([API Docs](https://thephoeron.github.io/cl-time-series/), [Repo](https://github.com/thephoeron/cl-time-series)): An in-progress time series data type with exact times, explicit gaps and lag operators.
+- CL-P-ADIC ([API Docs](https://thephoeron.github.io/cl-p-adic/), [Repo](https://github.com/thephoeron/cl-p-adic)): An in-progress library of p-adic numbers that track their own precision.
+- CL-CHANGEPOINT ([API Docs](https://thephoeron.github.io/cl-changepoint/), [Repo](https://github.com/thephoeron/cl-changepoint)): An in-progress library for detecting change points in time series, offline and online.
 
 ## Protocols
 
