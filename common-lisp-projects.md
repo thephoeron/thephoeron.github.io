@@ -26,6 +26,12 @@ permalink: /common-lisp-projects/
 - CL-P-ADIC ([API Docs](https://thephoeron.github.io/cl-p-adic/), [Repo](https://github.com/thephoeron/cl-p-adic)): An in-progress library of p-adic numbers that track their own precision.
 - CL-CHANGEPOINT ([API Docs](https://thephoeron.github.io/cl-changepoint/), [Repo](https://github.com/thephoeron/cl-changepoint)): An in-progress library for detecting change points in time series, offline and online.
 
+## Cryptography and Security
+
+- CL-ISAAC ([API Docs](https://thephoeron.github.io/cl-isaac/), [Repo](https://github.com/thephoeron/cl-isaac)): An optimized version of Bob Jenkins' ISAAC-32 and ISAAC-64 cryptographic random number generators.
+- CL-PQC ([API Docs](https://thephoeron.github.io/cl-pqc/), [Repo](https://github.com/thephoeron/cl-pqc)): A library of NIST's post-quantum algorithms, ML-KEM, ML-DSA and SLH-DSA, native and portable, with no foreign code.
+- CL-OPENPGP ([API Docs](https://thephoeron.github.io/cl-openpgp/), [Repo](https://github.com/thephoeron/cl-openpgp)): An OpenPGP library to sign, verify, encrypt and decrypt, native and portable, with no GnuPG or foreign code.
+
 ## Protocols
 
 - PROTOCOL-BETA ([Repo](https://github.com/thephoeron/protocol-beta)): A planned Protocol Buffers library, native and portable, with no `protoc` or foreign code.
@@ -54,7 +60,6 @@ permalink: /common-lisp-projects/
 - CL-CUNEIFORM ([Repo](https://github.com/thephoeron/cl-cuneiform)): A library for handling and parsing Unicode cuneiform signs, Sumerian and Akkadian, and their transliterations.
 - CL-DATALOG ([API Docs](https://thephoeron.github.io/cl-datalog/), [Repo](https://github.com/thephoeron/cl-datalog)): A DSL for Datalog, the declarative logic programming language.
 - CL-FIGLET ([API Docs](https://thephoeron.github.io/cl-figlet/), [Repo](https://github.com/thephoeron/cl-figlet)): A native rewrite of FIGlet that renders text as ASCII art in FIGlet and TOIlet fonts.
-- CL-ISAAC ([API Docs](https://thephoeron.github.io/cl-isaac/), [Repo](https://github.com/thephoeron/cl-isaac)): An optimized version of Bob Jenkins' ISAAC-32 and ISAAC-64 cryptographic random number generators.
 - CL-STRUCTURAL-DIFF ([API Docs](https://thephoeron.github.io/cl-structural-diff/), [Repo](https://github.com/thephoeron/cl-structural-diff)): A structural diff, patch and three-way merge for Lisp code that compares trees instead of lines.
 - GENERALIZED-REFERENCE ([API Docs](https://thephoeron.github.io/generalized-reference/), [Repo](https://github.com/thephoeron/generalized-reference)): A single interface for reading and setting places in nested data, by any sequence of place identifiers.
 - LET-OVER-LAMBDA ([API Docs](https://thephoeron.github.io/let-over-lambda/), [Repo](https://github.com/thephoeron/let-over-lambda)): A packaged version of the macros from Doug Hoyte's book *Let Over Lambda*, with community updates.
